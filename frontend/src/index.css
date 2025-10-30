@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary Colors (Educational Blue) */
+  --color-primary-50: #e6f1ff;
+  --color-primary-100: #b3d7ff;
+  --color-primary-200: #80bdff;
+  --color-primary-300: #4da3ff;
+  --color-primary-400: #1a89ff;
+  --color-primary-500: #0070f3;
+  --color-primary-600: #005cbf;
+  --color-primary-700: #00478c;
+  --color-primary-800: #003359;
+  --color-primary-900: #001f26;
+  
+  /* Secondary Colors (Educational Green) */
+  --color-secondary-50: #e6f7f0;
+  --color-secondary-100: #b3e7d1;
+  --color-secondary-200: #80d7b2;
+  --color-secondary-300: #4dc793;
+  --color-secondary-400: #1ab774;
+  --color-secondary-500: #00a55e;
+  --color-secondary-600: #00844b;
+  --color-secondary-700: #006338;
+  --color-secondary-800: #004225;
+  --color-secondary-900: #002112;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
