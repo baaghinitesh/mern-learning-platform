@@ -5,7 +5,7 @@
  */
 
 import api from '../utils/api';
-import { ApiResponse, Enrollment } from '../types';
+import type { ApiResponse, Enrollment } from '../types';
 
 export const enrollmentService = {
   /**

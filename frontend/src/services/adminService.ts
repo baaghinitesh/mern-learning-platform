@@ -5,7 +5,7 @@
  */
 
 import api from '../utils/api';
-import { ApiResponse, User, Course, DashboardStats } from '../types';
+import type { ApiResponse, User, Course, DashboardStats } from '../types';
 
 export const adminService = {
   /**

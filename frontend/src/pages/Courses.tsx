@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useCourses } from '../hooks/useCourses';
-import { CourseFilters, COURSE_CATEGORIES, COURSE_LEVELS, CLASS_LEVELS } from '../types';
+import { type CourseFilters, COURSE_CATEGORIES, COURSE_LEVELS, CLASS_LEVELS } from '../types';
 import LoadingSpinner from '../components/ui/LoadingSpinner';
 import Card from '../components/ui/Card';
 import { formatCurrency } from '../utils/helpers';

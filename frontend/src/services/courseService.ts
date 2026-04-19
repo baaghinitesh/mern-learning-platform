@@ -5,7 +5,7 @@
  */
 
 import api from '../utils/api';
-import { ApiResponse, Course, CourseFilters, CourseFormData } from '../types';
+import type { ApiResponse, Course, CourseFilters, CourseFormData } from '../types';
 
 export const courseService = {
   /**

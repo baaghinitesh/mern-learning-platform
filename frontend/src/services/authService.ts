@@ -5,7 +5,7 @@
  */
 
 import api from '../utils/api';
-import { ApiResponse, User } from '../types';
+import type { ApiResponse, User } from '../types';
 
 export const authService = {
   /**

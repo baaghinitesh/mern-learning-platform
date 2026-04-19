@@ -6,7 +6,7 @@
 
 import { useState, useEffect, useCallback } from 'react';
 import { courseService } from '../services/courseService';
-import { Course, CourseFilters } from '../types';
+import type { Course, CourseFilters } from '../types';
 
 export const useCourses = (filters?: CourseFilters) => {
   const [courses, setCourses] = useState<Course[]>([]);

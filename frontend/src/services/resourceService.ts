@@ -5,7 +5,7 @@
  */
 
 import api from '../utils/api';
-import { ApiResponse, Resource, ResourceFilters, ResourceFormData, ResourceHierarchy } from '../types';
+import type { ApiResponse, Resource, ResourceFilters, ResourceFormData, ResourceHierarchy } from '../types';
 
 export const resourceService = {
   /**
